@@ -1,7 +1,7 @@
 PKG_CODE="SSTtf"
 VERSION="5.0b8"
 URL="https://sourceforge.net/projects/tinyfugue/files/tinyfugue/5.0%20beta%208/tf-50b8.tar.gz/download"
-SHA256=""
+SHA256="3750a114cf947b1e3d71cecbe258cb830c39f3186c369e368d4662de9c50d989"
 
 build_tinyfugue() {
     banner "Building: tinyfugue ${VERSION}"
